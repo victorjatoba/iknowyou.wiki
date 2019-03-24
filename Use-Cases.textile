@@ -1,0 +1,6 @@
+1. As a doctor, I need to search for patient profiles using their name, so I can have access to their specific profile.
+2. As a doctor, I need to have a recent medical history displayed so I can treat turnbacks.
+3. As a doctor, I need to have access to medical history files, so I can learn what were the actions my colleague doctors took to treat the patient and if it was effective or not.
+
+
+
